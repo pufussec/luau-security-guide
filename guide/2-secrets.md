@@ -33,7 +33,7 @@ The person can still find your server's address and send junk to it. The differe
 - Cap the length of every field, and send `allowed_mentions: { parse: [] }` so nobody pings `@everyone` through you.
 - Accept only the method you use.
 
-[`examples/webhook-relay.mjs`](../examples/webhook-relay.mjs) does all of this in one file, with no dependencies.
+[`examples/webhook-relay.mjs`](../examples/webhook-relay.mjs) does all of this in one file, with no dependencies. To run it on Cloudflare and not on your own server, use [discord-webhook-relay](https://github.com/pufussec/discord-webhook-relay).
 
 If you would rather not run a server, Pufus has [shielded proxies](https://pufus.win) that keep the real address out of the script.
 
