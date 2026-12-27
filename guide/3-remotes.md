@@ -40,7 +40,7 @@ end)
 4. **State.** Are they alive, close enough and in the right round?
 5. **Rate.** Is this the hundredth call this second?
 
-[`examples/remote-guard.luau`](../examples/remote-guard.luau) has the type, range and rate checks ready to use.
+[`examples/remote-guard.luau`](../examples/remote-guard.luau) has the type, range and rate checks ready to use. [remote-guard](https://github.com/pufussec/remote-guard) is the complete version.
 
 ## Don't punish too fast
 
@@ -60,6 +60,8 @@ RegisterNetEvent("shop:buy", function(item)
     giveItem(src, item)
 end)
 ```
+
+[fivem-event-guard](https://github.com/pufussec/fivem-event-guard) does these checks for you.
 
 Save `source` in a local on the first line. It is a global, and after a `Wait` or a callback it may belong to another player.
 
